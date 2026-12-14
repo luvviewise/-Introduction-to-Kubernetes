@@ -12,16 +12,16 @@ spec:
         run: hello-world
     spec:
       containers:
-      - name: hello-world
-        image: us.icr.io/<my_namespace>/hello-world:1
+      - name: http
+        image: us.icr.io/sn-labs-vwise36/hello-world:1
         ports:
         - containerPort: 8080
         resources:
           limits:
-            cpu: 2m
+            cpu: 50m
             memory: 30Mi
           requests:
-            cpu: 1m
+            cpu: 20m
             memory: 10Mi  
         
       imagePullSecrets:
